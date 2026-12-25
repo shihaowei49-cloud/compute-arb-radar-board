@@ -1,7 +1,8 @@
-# Compute Arb Radar · 算力与泛羊毛机会汇总排行
+# Compute Arb Radar · 算力与泛羊毛双分部汇总排行
 
-- 在线访问：https://shihaowei49-cloud.github.io/compute-arb-radar-board/
-- 最近更新：2026-12-26 01:39 +08:00
-- 当前收录：去重独立机会 496 个（实时 S/A 级 126 个 · 多源共振 6 个）
+- 总入口（支持双分部一键切换）：https://shihaowei49-cloud.github.io/compute-arb-radar-board/
+- 🏛 合规正路分部直达：https://shihaowei49-cloud.github.io/compute-arb-radar-board/compliant.html （424 个独立机会）
+- ⚡ 非官方 / 灰区观察分部直达：https://shihaowei49-cloud.github.io/compute-arb-radar-board/unofficial.html （73 条观察线索）
+- 最近更新：2026-12-26 02:05 +08:00
 
 > 本仓库仅托管自动生成的纯只读公开汇总页，不包含任何后端代码、数据库或个人凭据。
